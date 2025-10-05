@@ -1,0 +1,10 @@
+langchain
+langgraph
+openai
+transformers
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+
